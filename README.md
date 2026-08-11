@@ -199,6 +199,8 @@ MAX('public cc_detail'[week_num2]) - 1
 
 ### Key Business Insights
 
+![Dashboard Insights](Dashboard%20Insights.pdf)
+
 * Male customers contributed higher revenue than female customers.
 * Blue and Silver credit cards accounted for approximately 93% of total transactions.
 * Texas (TX), New York (NY), and California (CA) contributed nearly 68% of overall revenue.
